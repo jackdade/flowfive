@@ -702,3 +702,20 @@ html:not(.js) .rv{opacity:1;transform:none}
 .track{touch-action:pan-x pan-y;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
 .mcard .dev{pointer-events:none}
 .pk .key{pointer-events:auto;cursor:pointer;appearance:none}
+
+/* oferta */
+.of{padding:64px 0 72px}
+.of-in{display:grid;gap:40px}
+.of .pill{background:var(--ink);color:var(--lima);margin-bottom:18px}
+.of .sub{color:var(--ink);margin-top:20px;font-weight:500}
+.of .btns{display:flex;flex-direction:column;gap:14px;margin-top:26px}
+.of-l{margin:0;border-top:3px solid var(--ink)}
+.of-l>div{padding:18px 0;border-bottom:3px solid var(--ink)}
+.of-l dt{font:800 22px/1.15 var(--f-t);letter-spacing:-.02em}
+.of-l dd{margin:6px 0 0;font-size:17px;line-height:1.45;max-width:46ch}
+@media (min-width:900px){
+ .of{padding:104px 0 112px}
+ .of-in{grid-template-columns:1.35fr 1fr;gap:72px;align-items:center}
+ .of .btns{flex-direction:row;flex-wrap:wrap}
+}
+@media (min-width:900px) and (max-width:1099px){#nav ul{gap:16px}#nav a,.hd-cta{white-space:nowrap}}
